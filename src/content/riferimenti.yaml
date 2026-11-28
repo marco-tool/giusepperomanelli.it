@@ -51,6 +51,7 @@
   url: https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0500439382
   altri:
     - { etichetta: scheda di catalogo completa, url: "https://sigecweb.beniculturali.it/sigec/item/print/ICCD5502511" }
+  sul_sito: { etichetta: Opere a Ca’ Pesaro, url: /opere-pubbliche/ca-pesaro/ }
 
 - id: capesaro-bagnante
   gruppo: opere
@@ -66,6 +67,7 @@
   fonte: Catalogo generale dei beni culturali (Ministero della cultura)
   descrizione: "Quattordici formelle in terracotta, 1957-1958 circa, nella chiesa di San Giuseppe di Castello a Venezia. Autore e data sono attribuiti dalla scheda su base stilistica."
   url: https://sigecweb.beniculturali.it/sigec/item/print/ICCD2806188
+  sul_sito: { etichetta: Via Crucis, url: /opere-pubbliche/san-giuseppe-di-castello/ }
 
 - id: gesu-lavoratore
   gruppo: opere
@@ -73,7 +75,7 @@
   fonte: Parrocchia di Gesù Lavoratore, Marghera
   descrizione: "Pagina della parrocchia sulla statua della Madonna di Fatima, con fotografie."
   url: https://www.gesulavoratore.it/madonna-di-fatima.php
-  sul_sito: { etichetta: Opere pubbliche, url: /opere-pubbliche/ }
+  sul_sito: { etichetta: Madonna di Fatima, url: /opere-pubbliche/marghera-madonna-di-fatima/ }
 
 - id: capesaro-partigiana
   gruppo: opere

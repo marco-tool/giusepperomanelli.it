@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { briciole, autore, SITE } from '../../seo';
+import { briciole, autore, taglia, SITE } from '../../seo';
 import { ZONE } from '../../zone';
 
 export async function getStaticPaths() {
@@ -12,7 +12,7 @@ const { l, vicini } = Astro.props;
 const { Content } = await render(l);
 const d = l.data;
 const path = `/opere-pubbliche/${l.id}/`;
-const descrizione = `${d.opere.join('; ')}. ${d.luogo}, ${d.citta}${d.anno ? `, ${d.anno}` : ''}. Opera di Giuseppe Romanelli, scultore veneziano.`.slice(0, 300);
+const descrizione = taglia(`Giuseppe Romanelli, ${d.luogo}, ${d.citta}${d.anno ? ` (${d.anno})` : ''}: ${d.opere.join('; ')}.`);
 const mappa = `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${d.luogo}, ${d.citta.replace(/\s*\(.*\)/, '')}`)}`;
 const jsonld = [
   briciole([['Giuseppe Romanelli', '/'], ['Opere pubbliche', '/opere-pubbliche/'], [d.title, path]]),

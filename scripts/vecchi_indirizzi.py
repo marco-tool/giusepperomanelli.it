@@ -60,7 +60,11 @@ for m in rows("wp8q_postmeta"):
 
 
 def esiste(u):
-    return (DIST / u.strip("/") / "index.html").exists() if u != "/" else True
+    """Pagina vera nella build (le pagine di rimando generate dalle build precedenti non contano)"""
+    if u == "/":
+        return True
+    f = DIST / u.strip("/") / "index.html"
+    return f.exists() and 'http-equiv="refresh"' not in f.read_text(encoding="utf-8")
 
 
 def norm(s):
@@ -95,7 +99,7 @@ def frontmatter(text):
 
 
 dove = {}  # nome file normalizzato -> nuovo indirizzo (le schede opera hanno la precedenza)
-for sezione, base in (("pagine", ""), ("mostre", "/mostre"), ("opere", "/opera")):
+for sezione, base in (("pagine", ""), ("mostre", "/mostre"), ("luoghi", "/opere-pubbliche"), ("opere", "/opera")):
     for f in sorted((CONTENT / sezione).glob("*.md")):
         t = f.read_text(encoding="utf-8")
         fm = frontmatter(t)
