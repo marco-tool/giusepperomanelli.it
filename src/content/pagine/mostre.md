@@ -30,5 +30,5 @@ L’archivio della Quadriennale conserva anche un fascicolo documentario sull’
 
 *I collegamenti alle schede dell'Archivio storico della Biennale (ASAC) e dell'Archivio della Quadriennale di Roma puntano a copie salvate su archive.org: le pagine originali non sono più consultabili sui siti degli enti.*
 
-Più sotto sono elencate, in ordine cronologico, le mostre dell’artista di cui si è conservata traccia o materiale grafico con il dettaglio delle opere esposte e la presentazione delle mostre.
+Qui sotto, in ordine cronologico, le mostre di cui resta traccia, con le opere esposte e i testi di presentazione quando ci sono.
 

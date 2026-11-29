@@ -34,7 +34,7 @@ const jsonld = [
       <dd><ul>{d.fonti.map((f) => <li>{f.url ? <a href={f.url} rel="noopener">{f.etichetta}</a> : f.url === undefined && f.etichetta.startsWith('Curriculum') ? <a href="/curriculum/">{f.etichetta}</a> : f.etichetta}</li>)}</ul></dd>{' '}
     </dl>
     <Content />
-    <p class="note">Le notizie vengono dalle fonti indicate: la collocazione attuale non sempre è stata verificata. Se conosci quest’opera o hai una fotografia, <a href="/contatti/">scrivici</a>.</p>
+    <p class="note">Le notizie vengono dalle fonti indicate. Dove si trovi oggi l’opera non sempre lo abbiamo verificato. Se conosci quest’opera o hai una fotografia, <a href="/contatti/">scrivici</a>.</p>
     {vicini.length > 0 && (
       <section class="altre" data-pagefind-ignore>
         <h2>Nella stessa zona</h2>
