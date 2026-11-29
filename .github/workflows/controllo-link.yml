@@ -1,0 +1,49 @@
+# Controllo trimestrale dei collegamenti della pagina /riferimenti/ (scripts/controllo_link.py).
+# Gira il 1° gennaio, aprile, luglio e ottobre (e a mano da Actions > "Controllo dei link" > Run workflow).
+#   Tutti ok      -> aggiorna la data "Collegamenti controllati il" e ripubblica il sito
+#   Qualche errore -> apre una issue "Controllo link" (o la aggiorna se è già aperta): GitHub manda una mail
+name: Controllo dei link
+
+on:
+  schedule:
+    - cron: '23 6 1 1,4,7,10 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controlla i collegamenti
+        id: controllo
+        run: python3 scripts/controllo_link.py --aggiorna-data && echo "esito=ok" >> "$GITHUB_OUTPUT" || echo "esito=problemi" >> "$GITHUB_OUTPUT"
+
+      - name: Tutto ok, aggiorna la data e ripubblica
+        if: steps.controllo.outputs.esito == 'ok'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet src/pages/riferimenti.astro; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Controllo trimestrale dei link: tutti ok" src/pages/riferimenti.astro
+          git push
+          # un push fatto con il token di Actions non avvia la pubblicazione: si lancia a mano
+          gh workflow run pubblica.yml --ref main
+
+      - name: Ci sono problemi, apri o aggiorna la issue
+        if: steps.controllo.outputs.esito == 'problemi'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          numero=$(gh issue list --state open --search "Controllo link in:title" --json number --jq '.[0].number')
+          if [ -n "$numero" ]; then
+            gh issue comment "$numero" --body-file controllo-link.md
+          else
+            gh issue create --title "Controllo link: collegamenti da sistemare in /riferimenti/" --body-file controllo-link.md
+          fi
