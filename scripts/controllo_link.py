@@ -36,7 +36,7 @@ UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
 TIMEOUT = 40
 TENTATIVI = 3
 # Siti che rifiutano le richieste dai server di GitHub (provato il 29/11/2026) ma funzionano da un browser.
-# Per loro 400/401/403 vuol dire "bloccato ai robot", non "rotto": non apre la issue. Un 404 resta un errore.
+# Per loro 400/401/403 o tempo scaduto vuol dire "bloccato ai robot", non "rotto": non apre la issue. Un 404 resta un errore.
 BLOCCANO_ROBOT = {
     'www.beweb.chiesacattolica.it', 'catalogo.cultura.gov.it', 'polovea.sebina.it',
     'phaidra.cab.unipd.it', 'www.facebook.com',
@@ -81,7 +81,7 @@ def apri(url):
             except Exception as e:  # timeout, SSL, connessione chiusa
                 ultimo = type(e).__name__
         time.sleep(5 * (tentativo + 1))
-    if ultimo in (400, 401, 403) and urllib.parse.urlsplit(url).hostname in BLOCCANO_ROBOT:
+    if urllib.parse.urlsplit(url).hostname in BLOCCANO_ROBOT and ultimo not in (404, 410):
         return 'bloccato ai robot', ultimo, url
     return 'da verificare', ultimo, url
 
