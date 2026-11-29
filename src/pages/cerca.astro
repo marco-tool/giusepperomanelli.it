@@ -1,0 +1,23 @@
+---
+// Ricerca interna: indice statico generato da Pagefind dopo la build (npm run build), nessun servizio esterno.
+// Pagina esclusa da Google (noindex) e dalla sitemap: i risultati di ricerca non sono contenuti da indicizzare.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Cerca nel sito" description="Cerca tra opere, mostre, opere pubbliche e testi su Giuseppe Romanelli." noindex>
+  <div class="prose cerca">
+    <h1>Cerca nel sito</h1>
+    <p>Titoli e materiali delle opere, chiese e città delle opere pubbliche, mostre, critici, anni.</p>
+  </div>
+  <div id="cerca" class="cerca-box"></div>
+  <noscript><p class="prose">La ricerca richiede JavaScript. In alternativa: <a href="/opere/">tutte le opere</a>, <a href="/opere-pubbliche/">opere pubbliche</a>, <a href="/mostre/">mostre</a>.</p></noscript>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const q = new URLSearchParams(location.search).get('q') || '';
+      const ui = new PagefindUI({ element: '#cerca', showSubResults: true, showImages: true, excerptLength: 24, resetStyles: false,
+        translations: { placeholder: 'Cerca: un titolo, una chiesa, un materiale, un anno…', clear_search: 'Cancella' } });
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+</Base>

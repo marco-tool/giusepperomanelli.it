@@ -65,7 +65,7 @@ export default defineConfig({
     breakpoints: [480, 680, 960, 1360],
   },
   integrations: [
-    sitemap({ filter: (page) => !page.includes('/404') }),
+    sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/cerca/') }),
     sizesImmaginiNeiTesti(),
     rimandiVecchiIndirizzi(),
   ],

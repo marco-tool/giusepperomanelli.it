@@ -224,3 +224,13 @@ main { max-width: var(--w); margin: 0 auto; padding: 48px 24px 80px; }
 .scheda-luogo dd { margin: 0; }
 .scheda-luogo ul { margin: 0; padding-left: 1.1em; }
 .prose .altre ul { padding-left: 1.2em; }
+
+/* Ricerca interna (Pagefind) */
+.nav-cerca { display: inline-flex; align-items: center; gap: 5px; }
+.nav-desktop .nav-cerca span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.cerca-box { max-width: 760px; margin: 8px auto 0;
+  --pagefind-ui-primary: var(--ink); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--paper);
+  --pagefind-ui-border: var(--line); --pagefind-ui-tag: var(--frame); --pagefind-ui-font: var(--sans); --pagefind-ui-border-radius: 4px; }
+.cerca-box .pagefind-ui__result-link { color: var(--ink); font-family: var(--serif, inherit); }
+.cerca-box mark { background: color-mix(in srgb, var(--accent) 18%, transparent); color: inherit; }
+.cerca-box .pagefind-ui__result-thumb:not(:has(img)) { display: none; }

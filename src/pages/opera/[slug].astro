@@ -66,7 +66,7 @@ const opera = {
 const jsonld = [opera, briciole([['Giuseppe Romanelli', '/'], ['Opere', '/opere/'], [cat, `/opere/${d.categoria}/`], [d.title, path]])];
 ---
 <Base title={titolo} description={descrizione} image={image} jsonld={jsonld}>
-  <a class="back" href={`/opere/${d.categoria}/`}>← {cat} ({totale})</a>
+  <a class="back" data-pagefind-ignore href={`/opere/${d.categoria}/`}>← {cat} ({totale})</a>
   <div class="opera">
     <div class="images">
       {d.immagini.map((img, i) => (
@@ -79,11 +79,11 @@ const jsonld = [opera, briciole([['Giuseppe Romanelli', '/'], ['Opere', '/opere/
     <div class="scheda">
       <h1 class="page-title">{d.title}</h1>
       <dl>
-        {d.anno && <><dt>Anno</dt><dd>{d.anno}</dd></>}
-        {d.materiale && <><dt>Tecnica</dt><dd>{d.materiale}</dd></>}
-        {d.dimensioni && <><dt>Dimensioni</dt><dd>{d.dimensioni}</dd></>}
-        <dt>Categoria</dt><dd><a href={`/opere/${d.categoria}/`}>{cat}</a></dd>
-        {d.immagini.length > 1 && <><dt>Foto</dt><dd>{d.immagini.length}</dd></>}
+        {d.anno && <><dt>Anno</dt>{' '}<dd>{d.anno}</dd>{' '}</>}
+        {d.materiale && <><dt>Tecnica</dt>{' '}<dd>{d.materiale}</dd>{' '}</>}
+        {d.dimensioni && <><dt>Dimensioni</dt>{' '}<dd>{d.dimensioni}</dd>{' '}</>}
+        <dt>Categoria</dt>{' '}<dd><a href={`/opere/${d.categoria}/`}>{cat}</a></dd>{' '}
+        {d.immagini.length > 1 && <><dt>Foto</dt>{' '}<dd>{d.immagini.length}</dd>{' '}</>}
       </dl>
       <div class="prose"><Content /></div>
       <nav class="pn">
@@ -93,7 +93,7 @@ const jsonld = [opera, briciole([['Giuseppe Romanelli', '/'], ['Opere', '/opere/
     </div>
   </div>
   {vicine.length > 0 && (
-    <section class="altre">
+    <section class="altre" data-pagefind-ignore>
       <h2>Altre opere · {cat}</h2>
       <Griglia opere={vicine} />
     </section>

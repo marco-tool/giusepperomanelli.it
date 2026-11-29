@@ -40,7 +40,7 @@ const evento = {
 ---
 <Base title={titolo} description={d.descrizione} image={image} jsonld={[evento, briciole([['Giuseppe Romanelli', '/'], ['Mostre', '/mostre/'], [titolo, path]])]}>
   <article class="prose captions">
-    <a class="back" href="/mostre/">← Tutte le mostre</a>
+    <a class="back" data-pagefind-ignore href="/mostre/">← Tutte le mostre</a>
     <span class="eyebrow">{d.luogo}</span>
     <h1>{d.title}</h1>
     <Content />

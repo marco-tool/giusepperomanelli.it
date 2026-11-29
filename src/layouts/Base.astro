@@ -15,12 +15,15 @@ interface Props {
   /** Dati strutturati schema.org: uno o più oggetti */
   jsonld?: object[];
   ogType?: string;
+  /** pagina da non indicizzare (né su Google né nella ricerca interna) */
+  noindex?: boolean;
 }
 const {
   title,
   description = 'Giuseppe Romanelli (Venezia 1916–1982), scultore veneziano allievo di Arturo Martini: biografia, catalogo di oltre 300 opere, mostre e opere pubbliche.',
   jsonld = [],
   ogType = 'website',
+  noindex = false,
 } = Astro.props;
 const image = Astro.props.image ?? (await ogImage());
 const fullTitle = title ? `${title} | Giuseppe Romanelli` : 'Giuseppe Romanelli, scultore veneziano (1916–1982)';
@@ -45,6 +48,7 @@ const menu = [
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Giuseppe Romanelli" />
     <meta property="og:locale" content="it_IT" />
@@ -67,13 +71,15 @@ const menu = [
         <summary>Menu</summary>
         <nav>
           {menu.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+        <a href="/cerca/" class="nav-cerca" aria-label="Cerca nel sito" aria-current={path.startsWith('/cerca/') ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Cerca</span></a>
         </nav>
       </details>
       <nav class="nav-desktop">
         {menu.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+        <a href="/cerca/" class="nav-cerca" aria-label="Cerca nel sito" aria-current={path.startsWith('/cerca/') ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Cerca</span></a>
       </nav>
     </header>
-    <main>
+    <main data-pagefind-body={noindex ? undefined : ''}>
       <slot />
     </main>
     <footer class="site-footer">

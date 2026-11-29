@@ -30,7 +30,7 @@ const descrizione = `${label} di Giuseppe Romanelli, ${SUFFISSO}: ${opere.length
 const jsonld = [briciole([['Giuseppe Romanelli', '/'], ['Opere', '/opere/'], [label, `/opere/${k}/`]])];
 ---
 <Base title={label} description={descrizione} image={image} jsonld={jsonld}>
-  <a class="back" href="/opere/">← Tutte le categorie</a>
+  <a class="back" data-pagefind-ignore href="/opere/">← Tutte le categorie</a>
   <h1 class="page-title">{label}</h1>
   <p class="lead">{opere.length} {opere.length === 1 ? 'opera' : 'opere'}, in ordine cronologico</p>
   <nav class="cat-nav">

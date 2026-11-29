@@ -32,7 +32,7 @@ for f in pagine:
     rel = "/" + str(f.parent.relative_to(DIST)).replace("\\", "/") + "/"
     if 'http-equiv="refresh"' in s:
         rimandi += 1
-    if re.search(r'name="robots"[^>]*noindex', s):
+    if re.search(r'name="robots"[^>]*noindex', s) and rel not in ("/cerca/", "/404.html/"):
         errori.append(f"{rel}: noindex")
     if "marco-tool.github.io" in s:
         errori.append(f"{rel}: indirizzo dell'anteprima")
