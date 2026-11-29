@@ -126,6 +126,42 @@
   url: https://unitesi.unive.it/retrieve/f2a990d4-01d6-49ba-a362-96b2fbcbcb71/818311-1160784.pdf
 
 # Cataloghi e pieghevoli in biblioteca
+- id: ia-biennale-1940
+  gruppo: archivi
+  titolo: "Venezia, Biennale XXII"
+  fonte: "Rassegna della XXII Biennale (Elio Zorzi), copia digitalizzata su Internet Archive"
+  anno: "1940"
+  descrizione: "Cita la Baccante di Romanelli tra le statue da giardino ammesse con il concorso della Biennale e una sua terracotta nella mostra del concorso per il ritratto."
+  url: https://archive.org/details/venezia-biennale-xxii-1940-1975
+  sul_sito: { etichetta: Biennale di Venezia, url: /mostre/#biennale-di-venezia }
+
+- id: ia-ca-pesaro
+  gruppo: studi
+  titolo: "Ca’ Pesaro 1919-1976"
+  fonte: "Silvio Branzi, copia digitalizzata su Internet Archive"
+  descrizione: "Rassegna delle mostre di Ca’ Pesaro: nomina Romanelli tra gli scultori veneti delle collettive, con Napoleone Martinuzzi, Franco Girelli, Toni Lucarda e Venanzo Crocetti."
+  url: https://archive.org/details/ca-pesaro-1919-1976
+  sul_sito: { etichetta: Opere a Ca’ Pesaro, url: /opere-pubbliche/ca-pesaro/ }
+
+- id: theotocos
+  gruppo: studi
+  titolo: "Enciclopedia mariana Theotócos, sezione XII: Maria nelle arti"
+  fonte: "Enciclopedia mariana Theotócos, copia digitalizzata su Internet Archive"
+  anno: "1954"
+  descrizione: "Tra gli scultori italiani che hanno presentato opere di soggetto mariano alle mostre d’arte sacra, in particolare alla Biennale nazionale d’arte sacra di Novara, nomina Giuseppe Romanelli."
+  url: https://archive.org/details/enciclopedia-mariana-theotocos
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
+- id: effigies-1957
+  gruppo: biblioteche
+  titolo: "Effigies et portraits. Vingt-cinq siècles d’art monétaire. Exposition internationale des médailleurs contemporains"
+  fonte: "Bibliothèque nationale, Parigi, catalogo della mostra (Internet Archive, prestito digitale)"
+  anno: "1957"
+  descrizione: "Al numero 976 la medaglia Il buon pastore (Le bon pasteur, 1956) di Giuseppe Romanelli."
+  url: https://archive.org/details/effigiesetportra00bibl
+  lingua: in francese
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
 - id: librinlinea-1963
   gruppo: biblioteche
   titolo: "Sculture di Giuseppe Romanelli: 5-18 ottobre 1963"
@@ -156,6 +192,42 @@
   sul_sito: { etichetta: Curriculum, url: /curriculum/ }
 
 # Altre presenze in rete
+- id: gazzetta-venezia-1940
+  gruppo: altro
+  titolo: "Gazzetta di Venezia, maggio 1940"
+  fonte: "Gazzetta di Venezia, copia digitalizzata su Internet Archive"
+  anno: "1940"
+  descrizione: "Cronaca dell’apertura della galleria d’arte Ongania a Venezia, con sculture di Romanelli; nello stesso mese, l’elenco degli artisti ammessi alla XXII Biennale con il concorso per medaglie dedicate allo sport, tra cui Romanelli."
+  url: https://archive.org/details/GV1940-05
+
+- id: piccolo-1966
+  gruppo: altro
+  titolo: "Gli scultori italiani alla Mostra d’arte sacra"
+  fonte: "Il Piccolo di Trieste, 28 settembre 1966 (Internet Archive)"
+  anno: "1966"
+  descrizione: "Recensione della seconda Mostra internazionale d’arte sacra alla Stazione marittima di Trieste: Romanelli espone due bronzi, una Sacra Famiglia e un Crocifisso."
+  url: https://archive.org/details/Piccolo_1966-09-28
+  sul_sito: { etichetta: Crocifisso, url: /opera/1966-bronzo-crocefisso/ }
+
+- id: romasette-2022
+  gruppo: altro
+  titolo: "Romasette, supplemento di Avvenire, 10 aprile 2022"
+  fonte: "Avvenire (Internet Archive)"
+  anno: "2022"
+  descrizione: "In un articolo sulla poesia di Pasquale Di Palmo si ricorda che il poeta ha dedicato alcuni versi a Romanelli, suo insegnante di educazione artistica all’Istituto Stefanini di Mestre."
+  url: https://archive.org/details/2022-04-10_202605
+
+- id: muvec-2026
+  gruppo: altro
+  titolo: "Klimt, Schiele, Kokoschka e il corpo nell’arte contemporanea"
+  fonte: "Fondazione Musei Civici di Venezia, MUVEC Mestre"
+  anno: "2026"
+  descrizione: "Mostra a cura di Elisabetta Barisoni (26 settembre 2026-14 febbraio 2027) con 47 opere, molte dalle collezioni di Ca’ Pesaro. Secondo Il Piccolo e il Messaggero Veneto del 26 settembre 2026, le sculture di Romanelli e di Alberto Viani introducono la sezione sul corpo negli anni Cinquanta e Sessanta."
+  url: https://muvemestre.visitmuve.it/mostra/klimt-schiele-kokoschka/
+  altri:
+    - { etichetta: articolo del Piccolo, url: "https://archive.org/details/Piccolo_2026-09-26" }
+  sul_sito: { etichetta: Mostre, url: /mostre/ }
+
 - id: invenicetoday-2018
   gruppo: altro
   titolo: "Atelier Venezia. Gli studi della Bevilacqua La Masa, 1901-1965"
@@ -202,7 +274,7 @@
   titolo: Sculture di Giuseppe Romanelli
   fonte: "Giuseppe Mazzariol, in «Venezia Arti», 14, p. 141"
   anno: "2000"
-  descrizione: ""
+  descrizione: "Testo di Mazzariol pubblicato insieme al saggio di Nico Stringa «Giuseppe Mazzariol sulla scultura: un testo dimenticato del 1945-46», nello stesso numero della rivista dell’Università Ca’ Foscari."
 
 - id: posocco-2015
   gruppo: stampa

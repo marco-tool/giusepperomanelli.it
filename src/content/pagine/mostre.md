@@ -1,6 +1,6 @@
 ---
 title: "Mostre"
-descrizione: "Le mostre di Giuseppe Romanelli dal 1937 al 2018: Biennale di Venezia, Quadriennale di Roma, mostre in Italia, Austria e Svizzera, opuscoli e testi critici."
+descrizione: "Le mostre di Giuseppe Romanelli dal 1937 al 2026: Biennale di Venezia, Quadriennale di Roma, mostre in Italia, Austria e Svizzera, opuscoli e testi critici."
 ---
 
 ![Giuseppe Romanelli a una sua mostra, accanto a una scultura in legno](../../assets/uploads/2019/08/IMG_0004.jpg)
@@ -11,7 +11,7 @@ Dal 1937 fino alla morte ha esposto a mostre personali e collettive, tra cui la 
 
 Opere esposte secondo gli annali dell’Archivio storico della Biennale (ASAC):
 
-- [XXII Biennale, 1940](https://web.archive.org/web/20220626073926/http://asac.labiennale.org/it/passpres/artivisive/annali.php?m=14&c=l&a=377554): [Canottaggio](/opera/1939-bronzo-canottaggio/), Arciere (due opere con questo titolo), Baccante, [Marisa](/opera/1938-terracotta-marisa/)
+- [XXII Biennale, 1940](https://web.archive.org/web/20220626073926/http://asac.labiennale.org/it/passpres/artivisive/annali.php?m=14&c=l&a=377554): [Canottaggio](/opera/1939-bronzo-canottaggio/), Arciere (due opere con questo titolo), Baccante (tra le statue da giardino del concorso della Biennale), [Marisa](/opera/1938-terracotta-marisa/)
 - [XXIII Biennale, 1942](https://web.archive.org/web/20220625162959/http://asac.labiennale.org/it/passpres/artivisive/annali.php?m=17&c=l&a=377554): [Paracadutisti](/opera/1941-terracotta-paracadutisti/), bassorilievo nel Padiglione dei Concorsi
 - [XXV Biennale, 1950](https://web.archive.org/web/20220625180017/http://asac.labiennale.org/it/passpres/artivisive/annali.php?m=228&c=l&a=377554): [Giochi di spiaggia](/opera/1950-legno-giochi-di-spiaggia/), Lotta libera, [I perdigiorno](/opera/1950-legno-i-perdigiorno/)
 - [XXVI Biennale, 1952](https://web.archive.org/web/20220625165249/http://asac.labiennale.org/it/passpres/artivisive/annali.php?m=229&c=l&a=377554): Medaglia (1951), Deposizione, Madre e figlio, Flagellazione, I perdigiorno (1952)

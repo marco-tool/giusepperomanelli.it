@@ -131,10 +131,15 @@ Sue opere figurano nelle seguenti Gallerie e Collezioni:
 *Queste mostre non compaiono nel curriculum dattiloscritto. Sono documentate da cataloghi, pieghevoli e repertori trovati nel 2026: le fonti sono nella pagina [Riferimenti](/riferimenti/).*
 
 - Milano, Angelicum, aprile-maggio 1950: VI Mostra italiana di arte sacra per la casa cristiana, con la scultura *Crocifissione*. Fonte: Dizionario d’arte Sartori, dal catalogo della mostra (p. 25).
+- Venezia, Galleria d’arte Ongania, maggio 1940: mostra inaugurale della galleria, con sculture di Romanelli, Ennio Pettenello, Luigi Pavanati e Angelo Franco. Fonte: Gazzetta di Venezia, maggio 1940.
+- Novara, Biennale nazionale d’arte sacra (dal 1949): Romanelli è tra gli scultori che vi hanno presentato opere di soggetto mariano. Fonte: Enciclopedia mariana Theotócos, 1954.
+- Parigi, Musée monétaire, maggio-settembre 1957: *Exposition internationale des médailleurs contemporains*, con la medaglia *Il buon pastore* (1956). Fonte: catalogo *Effigies et portraits*, Bibliothèque nationale, 1957, n. 976.
+- Trieste, Stazione marittima, settembre 1966: II Mostra internazionale d’arte sacra, con i bronzi *Sacra Famiglia* e *Crocifisso*. Fonte: Il Piccolo di Trieste, 28 settembre 1966.
 - Berna (Svizzera), Galerie Haudenschild & Laubscher, 15 marzo-15 maggio 1968: *Deux artistes vénitiens*, mostra a due con il pittore Domenico Boscolo. Fonte: catalogo della mostra, citato nella voce di Wikipedia.
 - Padova, Salone Autopiù, 18 aprile-4 maggio 1974: *Momenti più di scultura e grafica*, mostra di sculture e grafica di Romanelli. Fonte: pieghevole della mostra, conservato nelle biblioteche di Venezia e all’Università di Padova.
 - Venezia, Ateneo di San Basso, 1980: personale con catalogo di 14 pagine e 15 riproduzioni, testo di Virgilio Guidi. Fonte: scheda del catalogo nella raccolta dell’Associazione Miro Romagna. Non è chiaro se coincida con una delle due mostre veneziane del 1980 elencate nella pagina [Mostre](/mostre/).
 - Venezia, Galleria di Piazza San Marco, 4 marzo-29 aprile 2018: *Atelier Venezia. Gli studi della Bevilacqua La Masa, 1901-1965*, mostra per i 120 anni della Fondazione Bevilacqua La Masa dedicata agli artisti che ne occuparono gli studi. Romanelli è tra gli artisti elencati. Fonte: InVeniceToday.
+- Mestre, MUVEC, Casa delle Contemporaneità, 26 settembre 2026-14 febbraio 2027: *Klimt, Schiele, Kokoschka e il corpo nell’arte contemporanea*, mostra della Fondazione Musei Civici di Venezia a cura di Elisabetta Barisoni. Le sculture di Romanelli e di Alberto Viani introducono la sezione sul corpo negli anni Cinquanta e Sessanta. Fonte: Il Piccolo e Messaggero Veneto, 26 settembre 2026.
 
 ## Il curriculum originale
 
