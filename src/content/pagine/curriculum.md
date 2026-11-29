@@ -133,6 +133,7 @@ Sue opere figurano nelle seguenti Gallerie e Collezioni:
 - Milano, Angelicum, aprile-maggio 1950: VI Mostra italiana di arte sacra per la casa cristiana, con la scultura *Crocifissione*. Fonte: Dizionario d’arte Sartori, dal catalogo della mostra (p. 25).
 - Berna (Svizzera), Galerie Haudenschild & Laubscher, 15 marzo-15 maggio 1968: *Deux artistes vénitiens*, mostra a due con il pittore Domenico Boscolo. Fonte: catalogo della mostra, citato nella voce di Wikipedia.
 - Padova, Salone Autopiù, 18 aprile-4 maggio 1974: *Momenti più di scultura e grafica*, mostra di sculture e grafica di Romanelli. Fonte: pieghevole della mostra, conservato nelle biblioteche di Venezia e all’Università di Padova.
+- Venezia, Ateneo di San Basso, 1980: personale con catalogo di 14 pagine e 15 riproduzioni, testo di Virgilio Guidi. Fonte: scheda del catalogo nella raccolta dell’Associazione Miro Romagna. Non è chiaro se coincida con una delle due mostre veneziane del 1980 elencate nella pagina [Mostre](/mostre/).
 
 ## Il curriculum originale
 

@@ -9,3 +9,4 @@ fonte: "libreria 2019"
 da_completare: true
 ---
 
+Esposta alla XXII Esposizione Biennale Internazionale d’Arte di Venezia (1940), secondo gli annali dell’ASAC.

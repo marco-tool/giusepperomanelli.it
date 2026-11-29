@@ -85,13 +85,16 @@
   descrizione: "La mostra ha esposto i bozzetti del concorso del 1964 per il nuovo monumento alla Partigiana ai Giardini. Quello di Romanelli è citato, con quelli di Mascherini e Paganin, tra le proposte più stilizzate; vinse Augusto Murer."
   url: https://archivio-capesaro.visitmuve.it/?p=838
   lingua: in inglese
+  altri:
+    - { etichetta: "recensione di Exibart, 2005 (copia di Internet Archive): il bozzetto con sette donne a braccia alzate", url: "https://web.archive.org/web/20160304064756/http://www.exibart.com/notizia.asp?idnotizia=12766" }
+  sul_sito: { etichetta: il bozzetto, url: /opera/1964-bronzo-omaggio-alla-partigiana/ }
 
 # Archivi delle grandi mostre
 - id: asac
   gruppo: archivi
   titolo: Partecipazioni alla Biennale di Venezia
   fonte: ASAC, Archivio storico delle arti contemporanee della Biennale
-  descrizione: "Le presenze di Romanelli alle Biennali dal 1940 al 1956. La banca dati originale non è più in rete: il collegamento apre la copia conservata da Internet Archive."
+  descrizione: "Le presenze di Romanelli a sei Biennali dal 1940 al 1956, con i titoli delle 19 opere esposte (elencati nella pagina Mostre). La banca dati originale non è più in rete: il collegamento apre la copia conservata da Internet Archive."
   url: https://web.archive.org/web/20220626083013/http://asac.labiennale.org/it/passpres/artivisive/sem-ricerca.php?Spersona=377554
   sul_sito: { etichetta: Mostre, url: /mostre/ }
 
@@ -99,8 +102,8 @@
   gruppo: archivi
   titolo: Scheda artista
   fonte: ArBiQ, Archivio biblioteca della Quadriennale di Roma
-  descrizione: "Partecipazioni alla V, VI e VII Quadriennale. Anche qui il collegamento apre la copia conservata da Internet Archive."
-  url: https://web.archive.org/web/20241005181435/http://www.quadriennalediroma.org/arbiq_web/index.php?sezione=artisti&id=9683&ricerca=romanelli
+  descrizione: "Scheda anagrafica, partecipazioni alla V (1948), VI (1951-1952) e VIII (1959-1960) Quadriennale e fascicolo nel Fondo documentario artisti contemporanei. Il collegamento apre la copia del 2023 conservata da Internet Archive."
+  url: https://web.archive.org/web/20230510172836/http://www.quadriennalediroma.org/arbiq_web/index.php?sezione=artisti&id=9683&ricerca=
   sul_sito: { etichetta: Mostre, url: /mostre/ }
 
 # Studi e ricerche
@@ -141,6 +144,15 @@
   url: https://polovea.sebina.it/SebinaOpac/resource/momenti-piu-di-scultura-e-grafica-giuseppe-romanelli-scultore-salone-autopiu-padova-dal-18-aprile-al/VEA01557052
   altri:
     - { etichetta: "pieghevole digitalizzato (Università di Padova, raccolta Dalla Zorza)", url: "https://phaidra.cab.unipd.it/detail/o:434665?mode=full" }
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
+- id: san-basso-1980
+  gruppo: biblioteche
+  titolo: Giuseppe Romanelli
+  fonte: Associazione Miro Romagna, raccolta di cataloghi
+  anno: "1980"
+  descrizione: "Catalogo della personale all’Ateneo di San Basso a Venezia, 1980: 14 pagine più copertina, 22 × 16 cm, 15 riproduzioni, testo di Virgilio Guidi. La scheda non è più in rete: il collegamento apre la copia del 2023 conservata da Internet Archive."
+  url: https://web.archive.org/web/20230609222010/http://associazione.miroromagna.it/cataloghi-dettaglio.asp?id=139
   sul_sito: { etichetta: Curriculum, url: /curriculum/ }
 
 # Altre presenze in rete

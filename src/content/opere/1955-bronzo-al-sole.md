@@ -9,3 +9,4 @@ fonte: "libreria 2019"
 da_completare: true
 ---
 
+Un’opera intitolata «Al sole» (1955) è stata esposta alla XXVIII Esposizione Biennale Internazionale d’Arte di Venezia (1956), secondo gli annali dell’ASAC.
