@@ -35,6 +35,12 @@ UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/124.0 Safari/537.36 (controllo link giusepperomanelli.it)')
 TIMEOUT = 40
 TENTATIVI = 3
+# Siti che rifiutano le richieste dai server di GitHub (provato il 29/11/2026) ma funzionano da un browser.
+# Per loro 400/401/403 vuol dire "bloccato ai robot", non "rotto": non apre la issue. Un 404 resta un errore.
+BLOCCANO_ROBOT = {
+    'www.beweb.chiesacattolica.it', 'catalogo.cultura.gov.it', 'polovea.sebina.it',
+    'phaidra.cab.unipd.it', 'www.facebook.com',
+}
 
 
 def leggi_link():
@@ -75,6 +81,8 @@ def apri(url):
             except Exception as e:  # timeout, SSL, connessione chiusa
                 ultimo = type(e).__name__
         time.sleep(5 * (tentativo + 1))
+    if ultimo in (400, 401, 403) and urllib.parse.urlsplit(url).hostname in BLOCCANO_ROBOT:
+        return 'bloccato ai robot', ultimo, url
     return 'da verificare', ultimo, url
 
 
@@ -100,9 +108,11 @@ def main():
         esiti = list(ex.map(lambda v: (v, apri(v[1])), voci))
 
     oggi = datetime.date.today().isoformat()
-    problemi = [(v, e) for v, e in esiti if e[0] != 'ok']
+    problemi = [(v, e) for v, e in esiti if e[0] in ('rotto', 'da verificare')]
+    bloccati = [(v, e) for v, e in esiti if e[0] == 'bloccato ai robot']
     righe = [f'## Controllo dei collegamenti di /riferimenti/ ({oggi})', '',
-             f'{len(voci)} collegamenti controllati: {len(voci) - len(problemi)} ok, '
+             f'{len(voci)} collegamenti controllati: {len(voci) - len(problemi) - len(bloccati)} ok, '
+             f'{len(bloccati)} bloccati ai robot (siti noti, non contano come errore), '
              f'{sum(e[0] == "rotto" for _, e in problemi)} rotti, '
              f'{sum(e[0] == "da verificare" for _, e in problemi)} da verificare.', '']
     if problemi:
@@ -115,7 +125,10 @@ def main():
                   'copia di Internet Archive; se la fonte non esiste più, togliere la voce. '
                   'Poi aggiornare `CONTROLLO` in `src/pages/riferimenti.astro`.']
     else:
-        righe.append('Tutti i collegamenti rispondono.')
+        righe.append('Nessun collegamento rotto.')
+    if bloccati:
+        righe += ['', 'Bloccati ai robot (da aprire a mano ogni tanto): '
+                  + ', '.join(f'`{voce}`' for (voce, _), _ in bloccati) + '.']
     testo = '\n'.join(righe) + '\n'
     print(testo)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
