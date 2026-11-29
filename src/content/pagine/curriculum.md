@@ -134,6 +134,7 @@ Sue opere figurano nelle seguenti Gallerie e Collezioni:
 - Berna (Svizzera), Galerie Haudenschild & Laubscher, 15 marzo-15 maggio 1968: *Deux artistes vénitiens*, mostra a due con il pittore Domenico Boscolo. Fonte: catalogo della mostra, citato nella voce di Wikipedia.
 - Padova, Salone Autopiù, 18 aprile-4 maggio 1974: *Momenti più di scultura e grafica*, mostra di sculture e grafica di Romanelli. Fonte: pieghevole della mostra, conservato nelle biblioteche di Venezia e all’Università di Padova.
 - Venezia, Ateneo di San Basso, 1980: personale con catalogo di 14 pagine e 15 riproduzioni, testo di Virgilio Guidi. Fonte: scheda del catalogo nella raccolta dell’Associazione Miro Romagna. Non è chiaro se coincida con una delle due mostre veneziane del 1980 elencate nella pagina [Mostre](/mostre/).
+- Venezia, Galleria di Piazza San Marco, 4 marzo-29 aprile 2018: *Atelier Venezia. Gli studi della Bevilacqua La Masa, 1901-1965*, mostra per i 120 anni della Fondazione Bevilacqua La Masa dedicata agli artisti che ne occuparono gli studi. Romanelli è tra gli artisti elencati. Fonte: InVeniceToday.
 
 ## Il curriculum originale
 

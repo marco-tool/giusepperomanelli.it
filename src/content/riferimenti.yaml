@@ -156,6 +156,15 @@
   sul_sito: { etichetta: Curriculum, url: /curriculum/ }
 
 # Altre presenze in rete
+- id: invenicetoday-2018
+  gruppo: altro
+  titolo: "Atelier Venezia. Gli studi della Bevilacqua La Masa, 1901-1965"
+  fonte: InVeniceToday, guida agli eventi di Venezia
+  anno: "2018"
+  descrizione: "Scheda della mostra alla Galleria di Piazza San Marco (4 marzo-29 aprile 2018) per i 120 anni della Fondazione Bevilacqua La Masa. Romanelli è nell’elenco degli artisti che hanno avuto uno studio della Fondazione tra il 1901 e il 1965."
+  url: https://www.invenicetoday.com/musei/mostre/bevilaqualamasa/mostra_atelier_Venezia_studi_della_Bevilacqua_La_Masa_1901_1965.htm
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
 - id: facebook
   gruppo: altro
   titolo: Giuseppe Romanelli
