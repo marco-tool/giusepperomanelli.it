@@ -122,8 +122,44 @@
   titolo: "L’Opera Bevilacqua La Masa a Venezia: la ripresa dell’attività espositiva nel secondo dopoguerra (1947-1955)"
   fonte: "Margherita Divari, tesi di laurea magistrale, Università Ca’ Foscari Venezia"
   anno: "2013"
-  descrizione: "A pagina 41 Romanelli è citato con Luigi Pavanati, Eugenio Da Venezia e Marcello Leoncini tra gli artisti che nel 1947 lasciarono i loro incarichi nell’Opera Bevilacqua La Masa."
+  descrizione: "Ricostruisce dai verbali le collettive dal 1947 al 1954. Romanelli è tra gli artisti dimessi dagli organi dell’Opera nel 1947 (p. 41); il Ministero acquista il suo bronzo Nudo nel 1947 (p. 51), il Comune la terracotta Contemplazione nel 1948 (p. 66) e una commissione comunale ne propone l’acquisto di un disegno nel 1949 (p. 78); alla 41ª Collettiva (1953-1954) vince ex aequo con Bruno De Toffoli il premio di scultura per gli artisti oltre i trentacinque anni (p. 126). Nel 1954 lascia lo studio di Palazzo Carminati che divideva con Luigi Pavanati (p. 134)."
   url: https://unitesi.unive.it/retrieve/f2a990d4-01d6-49ba-a362-96b2fbcbcb71/818311-1160784.pdf
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
+- id: mariotti-2013
+  gruppo: studi
+  titolo: "«Un momento più felice del presente». Le mostre collettive annuali dell’Opera Bevilacqua La Masa dal 1958 al 1967"
+  fonte: "Giulia Mariotti, tesi di laurea magistrale, Università Ca’ Foscari Venezia"
+  anno: "2013"
+  descrizione: "Romanelli è tra gli espositori della Mostra degli artisti premiati dal 1952 al 1959 (p. 31), della mostra Scultori veneziani del 1961 (p. 58) e tra i maestri invitati alla 50ª Collettiva del 1962 (p. 73)."
+  url: https://unitesi.unive.it/bitstream/20.500.14247/5256/1/986340-1162982.pdf
+  sul_sito: { etichetta: Curriculum, url: /curriculum/ }
+
+- id: mascitti-2013
+  gruppo: studi
+  titolo: "Gli scultori italiani e l’arte sacra alle Biennali di Venezia 1948-1968"
+  fonte: "Barbara Mascitti, Economia della Cultura"
+  anno: "2013"
+  descrizione: "Studio sulla scultura sacra alle Biennali del dopoguerra: ricorda le due medaglie di Romanelli esposte nel 1952, Deposizione e Flagellazione. Articolo a pagamento."
+  url: https://www.rivisteweb.it/doi/10.1446/73335
+  sul_sito: { etichetta: Mostre, url: /mostre/ }
+
+- id: manzelle-2024
+  gruppo: studi
+  titolo: "Della natura anti-monumentale/prospettica/geometrica/classica di Venezia. L’allestimento di Carlo Scarpa per il Monumento Venezia alla Partigiana"
+  fonte: "Marco Manzelle, Ateneo Veneto"
+  anno: "2024"
+  descrizione: "Storia del monumento alla Partigiana ai Giardini: Romanelli è uno degli otto scultori veneti indicati nel bando del concorso del 1964 (p. 111); i bozzetti in bronzo restarono al Comune e sono conservati a Ca’ Pesaro."
+  url: https://air.iuav.it/bitstream/11578/359009/4/2025_Manzelle_Della%20natura%20anti-monumentale.pdf
+  sul_sito: { etichetta: il bozzetto, url: /opera/1964-bronzo-omaggio-alla-partigiana/ }
+
+- id: zonta-2018
+  gruppo: studi
+  titolo: "Licisco Magagnato e tredici artisti vicentini contemporanei"
+  fonte: "Roberta Zonta, tesi di laurea magistrale, Università Ca’ Foscari Venezia"
+  anno: "2018"
+  descrizione: "Nella scheda del ceramista Alessio Tasca (Nove, 1929): da studente all’Istituto d’arte ai Carmini fu aiutante di Romanelli nello studio di Ca’ Pesaro e ne ricevette, secondo Nico Stringa, la lezione più importante."
+  url: https://unitesi.unive.it/bitstream/20.500.14247/22399/1/817481-1203488.pdf
 
 # Cataloghi e pieghevoli in biblioteca
 - id: ia-biennale-1940
