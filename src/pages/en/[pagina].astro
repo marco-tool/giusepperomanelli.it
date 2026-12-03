@@ -1,0 +1,27 @@
+---
+// Pagine inglesi con controparte italiana: Biography, Curriculum, Contact. I testi sono in src/content/pages-en/.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { autore, briciole, SITE, PERSON_ID } from '../../seo';
+
+export async function getStaticPaths() {
+  const pagine = await getCollection('pagine_en', (p) => p.id !== 'home');
+  return pagine.map((p) => ({ params: { pagina: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const path = `/en/${p.id}/`;
+const url = `${SITE}${path}`;
+// Il Person completo (stesso @id) è nelle pagine italiane: qui lo si richiama soltanto, senza ripetere i dati
+const pagina =
+  p.id === 'biography'
+    ? { '@type': 'ProfilePage', '@id': `${url}#pagina`, url, name: p.data.title, inLanguage: 'en', mainEntity: autore }
+    : { '@type': p.id === 'contact' ? 'ContactPage' : 'WebPage', '@id': `${url}#pagina`, url, name: p.data.title, inLanguage: 'en', isPartOf: { '@id': `${SITE}/#sito` }, about: { '@id': PERSON_ID } };
+const jsonld: object[] = [briciole([['Giuseppe Romanelli', '/en/'], [p.data.title, path]]), pagina];
+---
+<Base lang="en" title={p.data.title} description={p.data.descrizione} jsonld={jsonld}>
+  <article class="prose">
+    <h1>{p.data.title}</h1>
+    <Content />
+  </article>
+</Base>

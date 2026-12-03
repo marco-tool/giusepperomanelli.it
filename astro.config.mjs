@@ -3,6 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { alternateSitemap } from './src/lingua.mjs';
 
 // Le immagini inserite nei testi (pagine delle mostre, curriculum, opere pubbliche) sono mostrate al massimo
 // a 680 px, la larghezza della colonna di testo. Astro dà loro "sizes" uguale alla larghezza originale:
@@ -55,6 +56,12 @@ function rimandiVecchiIndirizzi() {
   };
 }
 
+// Sitemap: le pagine che esistono in italiano e in inglese portano gli alternate (it, en, x-default = italiano).
+// L'opzione i18n di @astrojs/sitemap abbina le pagine dall'indirizzo senza prefisso di lingua, ma qui gli indirizzi
+// inglesi sono diversi (/biografia/ ~ /en/biography/): gli abbinamenti vengono da src/lingua.mjs, la stessa fonte
+// di hreflang e selettore di lingua, e passano dal campo "links" che l'opzione i18n riempirebbe da sé.
+const alternate = alternateSitemap();
+
 export default defineConfig({
   site: SITO,
   trailingSlash: 'always',
@@ -65,7 +72,10 @@ export default defineConfig({
     breakpoints: [480, 680, 960, 1360],
   },
   integrations: [
-    sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/cerca/') }),
+    sitemap({
+      filter: (page) => !page.includes('/404') && !page.includes('/cerca/'),
+      serialize: (item) => ({ ...item, links: alternate.get(item.url) }),
+    }),
     sizesImmaginiNeiTesti(),
     rimandiVecchiIndirizzi(),
   ],

@@ -7,6 +7,7 @@ Sito statico (Astro) dello scultore Giuseppe Romanelli (Venezia 1916–1982).
 | Cosa | Dove | Come si modifica |
 |---|---|---|
 | Biografia, Curriculum, Opere pubbliche, Contatti, Credits, testo Home | `src/content/pagine/*.md` | Si modifica il testo Markdown |
+| Testi inglesi (Home, Biography, Curriculum, Contact) | `src/content/pages-en/*.md` | Il nome del file è l'indirizzo (`biography.md` → `/en/biography/`); `pagina_it` indica la pagina italiana corrispondente |
 | Mostre | `src/content/mostre/AAAA-MM-GG.md` | Un file per mostra. Se il file ha testo o foto, la mostra ha una sua pagina; se è vuoto compare solo nell'elenco |
 | Opere | `src/content/opere/*.md` | Un file per opera: titolo, anno, categoria, materiale, immagini |
 | Immagini | `src/assets/uploads/` | Si richiamano dai Markdown con percorso relativo. Astro le converte in WebP in più misure |

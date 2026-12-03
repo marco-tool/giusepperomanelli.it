@@ -6,6 +6,8 @@ import '@fontsource/bodoni-moda/400.css';
 import '@fontsource/source-sans-3/400.css';
 import '../styles/global.css';
 import { ogImage } from '../seo';
+import { UI, type Lingua } from '../i18n';
+import { controparte } from '../lingua.mjs';
 
 interface Props {
   title?: string;
@@ -17,41 +19,41 @@ interface Props {
   ogType?: string;
   /** pagina da non indicizzare (né su Google né nella ricerca interna) */
   noindex?: boolean;
+  /** lingua della pagina: it (predefinita) o en */
+  lang?: Lingua;
 }
-const {
-  title,
-  description = 'Giuseppe Romanelli (Venezia 1916–1982), scultore veneziano allievo di Arturo Martini: biografia, catalogo di oltre 300 opere, mostre e opere pubbliche.',
-  jsonld = [],
-  ogType = 'website',
-  noindex = false,
-} = Astro.props;
+const { title, jsonld = [], ogType = 'website', noindex = false, lang = 'it' } = Astro.props;
+const ui = UI[lang];
+const description = Astro.props.description ?? ui.defaultDescription;
 const image = Astro.props.image ?? (await ogImage());
-const fullTitle = title ? `${title} | Giuseppe Romanelli` : 'Giuseppe Romanelli, scultore veneziano (1916–1982)';
+const fullTitle = title ? `${title} | Giuseppe Romanelli` : ui.siteTitle;
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
+// controparte nell'altra lingua: solo le pagine che esistono in italiano e in inglese hanno hreflang e selettore IT | EN
+const alt = controparte(path);
+const altUrl = alt && { it: new URL(alt.it, Astro.site).href, en: new URL(alt.en, Astro.site).href };
 const ld = jsonld.length ? JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonld }).replace(/</g, '\\u003c') : '';
-const menu = [
-  ['/biografia/', 'Biografia'],
-  ['/curriculum/', 'Curriculum'],
-  ['/opere/', 'Opere'],
-  ['/opere-pubbliche/', 'Opere pubbliche'],
-  ['/mostre/', 'Mostre'],
-  ['/riferimenti/', 'Riferimenti'],
-  ['/contatti/', 'Contatti'],
-];
+const menu = ui.menu;
+const cerca = ui.search;
+// i collegamenti dalle pagine inglesi alle sezioni solo italiane lo dicono anche ai programmi di lettura
+const hl = (nota?: string) => (nota ? 'it' : undefined);
 ---
 <!doctype html>
-<html lang="it">
+<html lang={ui.htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {altUrl && <link rel="alternate" hreflang="it" href={altUrl.it} />}
+    {altUrl && <link rel="alternate" hreflang="en" href={altUrl.en} />}
+    {altUrl && <link rel="alternate" hreflang="x-default" href={altUrl.it} />}
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Giuseppe Romanelli" />
-    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale" content={ui.ogLocale} />
+    {alt && <meta property="og:locale:alternate" content={lang === 'it' ? UI.en.ogLocale : UI.it.ogLocale} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -63,28 +65,35 @@ const menu = [
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/">
+      <a class="brand" href={ui.home}>
         <span class="brand-name">Giuseppe Romanelli</span>
-        <span class="brand-sub">scultore · Venezia 1916–1982</span>
+        <span class="brand-sub">{ui.brandSub}</span>
       </a>
       <details class="nav-mobile">
-        <summary>Menu</summary>
+        <summary>{ui.menuButton}</summary>
         <nav>
-          {menu.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
-        <a href="/cerca/" class="nav-cerca" aria-label="Cerca nel sito" aria-current={path.startsWith('/cerca/') ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Cerca</span></a>
+          {menu.map(([href, label, nota]) => <a href={href} hreflang={hl(nota)} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}{nota && <small class="lang-note"> {nota}</small>}</a>)}
+        <a href={cerca.href} hreflang={hl(cerca.nota)} class="nav-cerca" aria-label={cerca.aria} aria-current={path.startsWith(cerca.href) ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>{cerca.label}{cerca.nota && <small class="lang-note"> {cerca.nota}</small>}</span></a>
         </nav>
       </details>
-      <nav class="nav-desktop">
-        {menu.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
-        <a href="/cerca/" class="nav-cerca" aria-label="Cerca nel sito" aria-current={path.startsWith('/cerca/') ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Cerca</span></a>
+      <nav class={lang === 'en' ? 'nav-desktop nav-en' : 'nav-desktop'}>
+        {menu.map(([href, label, nota]) => <a href={href} hreflang={hl(nota)} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}{nota && <small class="lang-note"> {nota}</small>}</a>)}
+        <a href={cerca.href} hreflang={hl(cerca.nota)} class="nav-cerca" aria-label={cerca.aria} aria-current={path.startsWith(cerca.href) ? 'page' : undefined}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>{cerca.label}</span></a>
       </nav>
+      {alt && (
+        <nav class="lang-switch" aria-label={ui.langLabel}>
+          {lang === 'it' ? <span lang="it" aria-current="true">IT</span> : <a href={alt.it} lang="it" hreflang="it">IT</a>}
+          <span aria-hidden="true">|</span>
+          {lang === 'en' ? <span lang="en" aria-current="true">EN</span> : <a href={alt.en} lang="en" hreflang="en">EN</a>}
+        </nav>
+      )}
     </header>
     <main data-pagefind-body={noindex ? undefined : ''}>
       <slot />
     </main>
     <footer class="site-footer">
-      <p>© Famiglia Romanelli. Tutto il materiale pubblicato è di proprietà della famiglia dell'artista: per utilizzarlo è richiesto il consenso esplicito.</p>
-      <p><a href="/contatti/">Contatti</a> · <a href="/credits/">Credits</a></p>
+      <p><Fragment set:html={ui.copyright} /></p>
+      <p>{ui.footerLinks.map(([href, label, nota], i) => <>{i > 0 && ' · '}<a href={href} hreflang={hl(nota)}>{label}</a>{nota && ` ${nota}`}</>)}</p>
     </footer>
   </body>
 </html>

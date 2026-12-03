@@ -234,3 +234,13 @@ main { max-width: var(--w); margin: 0 auto; padding: 48px 24px 80px; }
 .cerca-box .pagefind-ui__result-link { color: var(--ink); font-family: var(--serif, inherit); }
 .cerca-box mark { background: color-mix(in srgb, var(--accent) 18%, transparent); color: inherit; }
 .cerca-box .pagefind-ui__result-thumb:not(:has(img)) { display: none; }
+
+/* Versione inglese: selettore di lingua e indicazione "(in Italian)" sulle voci che portano a sezioni solo italiane */
+.brand { margin-right: auto; }
+.lang-switch { display: flex; gap: 7px; align-items: baseline; font-family: var(--sans); font-size: 0.85rem; letter-spacing: 0.06em; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 3px; }
+.lang-note { font-size: 0.78em; color: var(--muted); white-space: nowrap; }
+.card h2 .lang-note { font-family: var(--sans); font-size: 0.6em; letter-spacing: 0.02em; }
+.nav-desktop.nav-en { flex-wrap: wrap; justify-content: flex-end; gap: 6px 18px; max-width: 700px; }
+.nav-desktop.nav-en a { white-space: nowrap; }
+@media (max-width: 900px) { .nav-mobile nav .nav-cerca span { white-space: normal; } }
