@@ -14,7 +14,7 @@ Giuseppe Romanelli has sculpted and drawn since the time when, still a child, he
 
 His meeting with Arturo Martini was very important to him; it had a great influence on his formation.
 
-In the meantime Marino Marini happened to see his works and praised their sense of measure and capacity for synthesis.
+In the meantime Marino Marini happened to see his works and praised their sense of proportion and power of synthesis.
 
 He graduated from the Istituto d'Arte dei Carmini (Venice) and the Accademia delle Belle Arti (Venice).
 
@@ -96,7 +96,7 @@ His works appear in the following galleries and collections:
 
 **Important works executed for public and religious buildings are found in Venice, in addition to those named above:**
 
-- Cemetery of Venice – works commissioned by the Comune for the arrangement of the cemetery.
+- Cemetery of Venice – works commissioned by the Comune for the refurbishment of the cemetery.
 - Two bas-reliefs in Istrian stone, 2 x 3.40 m each. One bas-relief in repoussé copper, *Tempesta sedata* (Calming of the Storm), 1.10 x 2.50 m, in memory of the first mayor of the city of Venice after the Liberation.
 - Church of S. Giuseppe di Castello: *Via Crucis* (Stations of the Cross) in polychrome ceramic, a wooden crucifix.
 - Church of San Trovaso: *Crocefisso* (Crucifix) in mansonia wood.
@@ -111,8 +111,8 @@ His works appear in the following galleries and collections:
 - Church of San Antonio, Lido, Venice – sculpture in marble – deposition.
 - Sant'Elena sports stadium – Venice – a bas-relief in Istrian stone. In memory of the victims of Superga.
 - Church of Ca' Bianca: statue of *Maria* in mansonia wood, 0.60 x 0.40 x 1.00 m
-- Mestre (Venice), Villaggio Sartori: *San Giovanni Battista* in bronze with a baptismal font in copper, (Mestre cemetery, Venice – works commissioned by the Comune di Mestre, Venice, for the arrangement of the cemetery itself) – two large bas-reliefs in Istrian stone, 3.50 x 1.50 m, a bronze *Crocefisso*, 1.80 x 1.80 m, four bas-reliefs in Istrian stone, 0.90 x 2.60 m, decorating the mortuary chamber.
-- Jesolo (Venice) – cemetery – works commissioned by the Comune for the arrangement of the cemetery; two statues in small bronze of Verona, *Redentore* (Redeemer), *Deposizione*, 1.50 x 0.70 x 2.00 m
+- Mestre (Venice), Villaggio Sartori: *San Giovanni Battista* in bronze with a baptismal font in copper, (Mestre cemetery, Venice – works commissioned by the Comune di Mestre, Venice, for the refurbishment of the cemetery itself) – two large bas-reliefs in Istrian stone, 3.50 x 1.50 m, a bronze *Crocefisso*, 1.80 x 1.80 m, four bas-reliefs in Istrian stone, 0.90 x 2.60 m, decorating the mortuary chamber.
+- Jesolo (Venice) – cemetery – works commissioned by the Comune for the refurbishment of the cemetery; two statues in Verona stone (*‘bronzetto di Verona’*), *Redentore* (Redeemer), *Deposizione*, 1.50 x 0.70 x 2.00 m
 - Diocese of Trento – 6 statues in silvered bronze, depicting St Tarcisius, St Francis, St Clare, St Thomas Aquinas, St Catherine, St Pius X, and an altar crucifix. Works commissioned by the Very Reverend Don Giovanni Battista Mezzi of the Diocese of Trento, 1959.
 - Quarto d'Altino (Venice), church of San Michele (bell tower): statue in repoussé stainless steel, 0.80 x 0.80 x 4.00 m.
 - San Donà di Piave (Venice): church of the Civil Hospital, bas-relief in repoussé copper and silver, *Deposizione*, *Ultima Cena* (Last Supper), *Fede* (Faith), *Speranza* (Hope), *Carità* (Charity), and statue of *San Giovanni Battista* in bronze.
@@ -191,9 +191,9 @@ Manlio Alzetta, Silvio Branzi, Marzio Bugatti, Giacomo Caramel, Ugo Fasolo, Teo 
 <details class="trascrizione">
 <summary>Transcription</summary>
 
-Roffaeré, A. Scheiwegg, Franco Solmi, Mario Stefani, Gigi Scarpa, G. Tansini, Leila Uritker, Orio Vidolini, G. Zaugg, Dr. Leiler, Toni Toniato, Giovanni Mariacher, Fraccalini, F. Burzotta, Di Blasi, A. D'Este, Gazzardi, Mario Ancona, Carlo della Corte, Carlo 'galasso, Virgilio Guidi, Dino Formaggio, E. De Martini, Giulio Gasparotti, Walter Nowoty, Giorgio Dal Bò, Mons. Ilario Quntarelli, Giorgio Segato, Laura Sesler, Gheno.
+Roffaeré, A. Scheiwegg, Franco Solmi, Mario Stefani, Gigi Scarpa, G. Tansini, Leila Uritker, Orio Vidolini, G. Zaugg, Dr. Leiler, Toni Toniato, Giovanni Mariacher, Fraccalini, F. Burzotta, Di Blasi, A. D'Este, Gazzardi, Mario Ancona, Carlo della Corte, Carlo Galasso, Virgilio Guidi, Dino Formaggio, E. De Martini, Giulio Gasparotti, Walter Nowoty, Giorgio Dal Bò, Mons. Ilario Quintarelli, Giorgio Segato, Laura Sesler, Gheno.
 
-To finish, I quote the words that the painter Virgilio Guidi writes about him (Romanelli) in "Fra le righe" (<span lang="it">Come Martini, Romanelli è un operaio che non si veste a festa con abiti provvisori</span>).
+To finish, I quote the words that the painter Virgilio Guidi writes about him (Romanelli) in "Fra le righe": “Like Martini, Romanelli is a workman who does not dress up for the occasion in makeshift clothes” (<span lang="it">“Come Martini, Romanelli è un operaio che non si veste a festa con abiti provvisori”</span>).
 
 <span lang="it">Ha conoscenza formidabile di tutte le materie che adopera, conosce tutti i marmi e le pietre della Versiglia, incide sulla pietra come un incisore su lastra di zinco e qui bisogna dire che la sua produzione grafica è enorme e sapientissima.</span>
 

@@ -79,7 +79,7 @@ Dall’Archivio storico d’Arte contemporanea della Biennale di Venezia si vede
 - Seconda Mostra Nazionale d’Arte Sacra –Bergamo 1948 – Segnalato
 - Premio per la scultura – Concorso premi di incoraggiamento ad artisti e studiosi d’arte indetto dal Ministero della Pubblica Istruzione – 16 Aprile 1948 Biennale d’Arte  triveneta – II Mostra.
 - XXVI Mostra Collettiva Opera Bevilacqua La Masa –Venezia 1949 – Segnalato – Acquisto del Comune di Venezia per la galleria Internazionale di Arte Moderna di Venezia.
-- XXVII Mostra Collettiva Opera Bevilacqua La Masa – Venezia 1950 – Segnalato – Acquisto del Comune di Venezia.
+- XXXVII Mostra Collettiva Opera Bevilacqua La Masa – Venezia 1950 – Segnalato – Acquisto del Comune di Venezia.
 - Mostra Premio S.Remo di scultura,S.Remo 1952.
 - Premio per la scultura nel premio d’arte sacra “Litte”di Pordenone 1953.
 - Esecuzione di 12 Medaglie Premio in argento per la Mostra Internazionale Cinematografica della Biennale di Venezia 1954-1956.
