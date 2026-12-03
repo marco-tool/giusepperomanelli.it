@@ -3,4 +3,6 @@ import Base from '../layouts/Base.astro';
 ---
 <Base title="Pagina non trovata">
   <div class="prose"><h1>Pagina non trovata</h1><p>La pagina cercata non esiste più. Torna alla <a href="/">home</a>.</p></div>
+  <!-- GitHub Pages serve un solo 404.html: chi sbaglia un indirizzo /en/ vede la versione inglese -->
+  <script is:inline>if (location.pathname.indexOf('/en/') === 0) location.replace('/en/404/');</script>
 </Base>

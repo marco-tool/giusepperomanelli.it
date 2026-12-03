@@ -12,6 +12,19 @@ const pagine = defineCollection({
   }),
 });
 
+// Pagine inglesi (Home, Biography, Curriculum, Contact): stesso schema delle pagine fisse italiane.
+// Il nome del file è l'indirizzo inglese (biography.md -> /en/biography/); "pagina_it" è la pagina italiana corrispondente
+// (nome del file in src/content/pagine, senza .md) e serve a hreflang, selettore di lingua e sitemap (src/lingua.mjs).
+const pagine_en = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/pages-en' }),
+  schema: z.object({
+    title: z.string(),
+    // meta description per Google (max 155 caratteri)
+    descrizione: z.string().max(155).optional(),
+    pagina_it: z.string(),
+  }),
+});
+
 // Una mostra = un file. Se il file ha testo o foto, la mostra ha una sua pagina.
 const mostre = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/mostre' }),
@@ -86,4 +99,4 @@ const luoghi = defineCollection({
   }),
 });
 
-export const collections = { pagine, mostre, opere, riferimenti, luoghi };
+export const collections = { pagine, pagine_en, mostre, opere, riferimenti, luoghi };
