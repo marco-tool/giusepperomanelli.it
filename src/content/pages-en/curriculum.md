@@ -90,7 +90,7 @@ His works appear in the following galleries and collections:
 - Dr Alfredo Zannini – Padua – *Crocifissione* (Crucifixion) – terracotta
 - Rag. Lorenzo and Alda Ruzzante – Duna Fiorita (Caorle) – glazed terracotta – *innamorati a Venezia* (Lovers in Venice)
 - I.L.V.A. plant, Marghera – Venice – bronze bas-relief – *deposizione*
-- Monsignor Prof. Don Ilario Quntarelli – Venice – a sculpture in wood: *Annunciazione* (Annunciation) of 1955
+- Monsignor Prof. Don Ilario Quintarelli – Venice – a sculpture in wood: *Annunciazione* (Annunciation) of 1955
 - Cassa di Risparmio, head office – S. Luca – two bas-reliefs, in repoussé copper and brass with elements in gold and silver
 - São Paulo, Brazil – Rosi Frontini Collection – terracotta bas-relief: *resurrezione della carne* (Resurrection of the Flesh)
 
@@ -195,8 +195,8 @@ Roffaeré, A. Scheiwegg, Franco Solmi, Mario Stefani, Gigi Scarpa, G. Tansini, L
 
 To finish, I quote the words that the painter Virgilio Guidi writes about him (Romanelli) in "Fra le righe": “Like Martini, Romanelli is a workman who does not dress up for the occasion in makeshift clothes” (<span lang="it">“Come Martini, Romanelli è un operaio che non si veste a festa con abiti provvisori”</span>).
 
-<span lang="it">Ha conoscenza formidabile di tutte le materie che adopera, conosce tutti i marmi e le pietre della Versiglia, incide sulla pietra come un incisore su lastra di zinco e qui bisogna dire che la sua produzione grafica è enorme e sapientissima.</span>
+“He has a formidable knowledge of all the materials he uses; he knows all the marbles and stones of Versilia; he carves into stone as an engraver works a zinc plate, and here it must be said that his graphic work is vast and highly accomplished.” (<span lang="it">“Ha conoscenza formidabile di tutte le materie che adopera, conosce tutti i marmi e le pietre della Versiglia, incide sulla pietra come un incisore su lastra di zinco e qui bisogna dire che la sua produzione grafica è enorme e sapientissima.”</span>)
 
-<span lang="it">Il discorso sarebbe lungo: dico solo che bisogna riconoscere ormai la misura che è possibile chiamare (Romanelliana).</span>
+“There would be much more to say: I will only say that by now we must recognise the sense of proportion that can be called ‘Romanellian’.” (<span lang="it">“Il discorso sarebbe lungo: dico solo che bisogna riconoscere ormai la misura che è possibile chiamare (Romanelliana).”</span>)
 
 </details>
