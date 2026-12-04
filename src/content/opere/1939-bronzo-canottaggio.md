@@ -5,7 +5,11 @@ categoria: "bronzi"
 materiale: "Bronzo, medaglia"
 immagini: 
   - "../../assets/opere/Bronzi/1940-B.-min.jpg"
-fonte: "libreria 2019"
+  - "../../assets/opere/Bronzi/1939-bronzo-canottaggio-facebook.jpg"
+didascalie:
+  - ""
+  - "Un’altra copia della stessa fotografia, pubblicata sul profilo Facebook «Giuseppe Romanelli»."
+fonte: "libreria 2019 + aggiunta 2026"
 da_completare: true
 ---
 
