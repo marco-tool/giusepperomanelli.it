@@ -22,6 +22,6 @@ fonti:
 
 Il curriculum registra anche acquisti del Comune di Venezia e del Ministero della Pubblica istruzione per la Galleria alle mostre Bevilacqua La Masa del 1947, 1949 e 1950.
 
-*La bagnante* entrò nella collezione tra il 1999 e il 2004, donata dagli eredi. Il museo la presentò nella mostra «Terza dimensione. Scultori per Ca’ Pesaro» (5 giugno - 4 luglio 2004), dedicata alle opere donate dagli artisti o dai loro eredi, e poi in «Le forme del moderno». Secondo il catalogo del 2006, nella raccolta le opere di Romanelli sono sei.
+*La bagnante* entrò nella collezione tra il 1999 e il 2004, donata dagli eredi. Il museo la presentò nella mostra «Terza dimensione. Scultori per Ca’ Pesaro» (5 giugno - 4 luglio 2004), dedicata alle opere donate dagli artisti o dai loro eredi, e la espose anche in «Le forme del moderno». Secondo la tesi di Elisa Lucerna, che rimanda al catalogo di Flavia Scotton del 2006, le opere di Romanelli nella raccolta sono sei.
 
 Il *Tondo* è stato esposto al Centro Culturale Candiani di Mestre nella mostra [Matisse e la luce del Mediterraneo](/mostre/) (28 settembre 2024 - 4 marzo 2025), costruita sulle collezioni di Ca’ Pesaro.
