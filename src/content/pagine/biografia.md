@@ -24,6 +24,7 @@ La sua carriera di scultore lo porta a partecipare a più Biennali d'Arte a Vene
 <p>In questa pagina</p>
 <ol>
 <li><a href="#il-percorso">Il percorso</a></li>
+<li><a href="#un-allievo-alessio-tasca">Un allievo: Alessio Tasca</a></li>
 <li><a href="#le-mostre">Le mostre</a></li>
 <li><a href="#premi-e-riconoscimenti">Premi e riconoscimenti</a></li>
 <li><a href="#opere-per-edifici-pubblici-e-religiosi">Opere per edifici pubblici e religiosi</a></li>
@@ -87,6 +88,14 @@ Le più recenti manifestazioni sono presso la:
 - **1978** Ateneo San Basso, piazzetta dei Leoncini, Venezia
 - **1979** Plus Art, Mestre
 - **1980** Gli Artisti per la scuola – Comune di Venezia, Assessorato alla Pubblica Istruzione – Centro Civico – Mestre; Galleria Graziussi, Campo San Fantin, Venezia
+
+## Un allievo: Alessio Tasca
+
+Il ceramista **Alessio Tasca** (Nove, 1929 – Heilbronn, 2020) fu allievo di Romanelli all'Istituto d'arte dei Carmini tra il 1945 e il 1948. In quegli anni fu anche suo aiutante nello studio di Ca' Pesaro. Per lo storico dell'arte Nico Stringa fu Romanelli a dargli la lezione più importante.
+
+Tasca espose poi alle Triennali di Milano del 1951 e del 1954 e alle Biennali di Venezia dal 1952 al 1964.
+
+<p class="note">Sezione aggiunta nel 2026. Fonti: scheda di Alessio Tasca nel catalogo del Patrimonio culturale dell'Emilia-Romagna; tesi di Renata Zonta (Ca' Foscari, 2018), che cita il saggio di Nico Stringa del 1997. I collegamenti sono nella pagina <a href="/riferimenti/#studi">Riferimenti</a>.</p>
 
 ## Le mostre
 

@@ -25,6 +25,7 @@ His career as a sculptor led him to take part in several Venice Biennales and Ro
 <p>On this page</p>
 <ol>
 <li><a href="#his-career">His career</a></li>
+<li><a href="#a-pupil-alessio-tasca">A pupil: Alessio Tasca</a></li>
 <li><a href="#exhibitions">Exhibitions</a></li>
 <li><a href="#prizes-and-awards">Prizes and awards</a></li>
 <li><a href="#works-for-public-and-religious-buildings">Works for public and religious buildings</a></li>
@@ -90,6 +91,14 @@ His most recent exhibitions were at:
 - **1978** Ateneo San Basso, Piazzetta dei Leoncini, Venice
 - **1979** Plus Art, Mestre
 - **1980** *Gli Artisti per la scuola* (Artists for the School) – Comune di Venezia, Assessorato alla Pubblica Istruzione – Centro Civico – Mestre; Galleria Graziussi, Campo San Fantin, Venice
+
+## A pupil: Alessio Tasca
+
+The ceramic artist **Alessio Tasca** (Nove, 1929 – Heilbronn, 2020) was Romanelli's pupil at the Istituto d'Arte dei Carmini between 1945 and 1948. In those years he was also his assistant in the studio at Ca' Pesaro. According to the art historian Nico Stringa, it was Romanelli who gave him his most important lesson.
+
+Tasca went on to exhibit at the Milan Triennales of 1951 and 1954 and at the Venice Biennales from 1952 to 1964.
+
+<p class="note">Section added in 2026. Sources: the entry on Alessio Tasca in the Emilia-Romagna cultural heritage catalogue; Renata Zonta's thesis (Ca' Foscari, 2018), which quotes Nico Stringa's essay of 1997. Links are on the page <a href="/riferimenti/#studi">Riferimenti</a> <span class="lang-note">(in Italian)</span>.</p>
 
 ## Exhibitions
 

@@ -6,7 +6,7 @@ luogo: "Ca’ Pesaro, Galleria internazionale d’arte moderna"
 citta: "Venezia"
 opere:
   - "Figura femminile nuda seduta, bronzo (inventario S. 241)"
-  - "Bagnante, gesso, anni Cinquanta"
+  - "La bagnante, gesso, 1953, cm 118 × 90 × 50, dono degli eredi"
   - "Tondo, acquisto del museo (secondo la famiglia); esposto a Mestre nel 2024-2025"
   - "Omaggio alla partigiana: undici disegni a matita e alcuni ritratti (secondo il curriculum)"
 fonti:
@@ -15,9 +15,13 @@ fonti:
     url: https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0500439382
   - etichetta: "Archivio del sito di Ca’ Pesaro"
     url: https://archivio-capesaro.visitmuve.it/?p=765
+  - etichetta: "Elisa Lucerna, tesi di laurea, Università Ca’ Foscari Venezia, 2016"
+    url: https://unitesi.unive.it/retrieve/e49403e6-e619-4e2b-8c12-c5fa9ed4d2d2/846071-1186977.pdf
   - etichetta: "Comunicazione della famiglia (dicembre 2026)"
 ---
 
 Il curriculum registra anche acquisti del Comune di Venezia e del Ministero della Pubblica istruzione per la Galleria alle mostre Bevilacqua La Masa del 1947, 1949 e 1950.
+
+*La bagnante* entrò nella collezione tra il 1999 e il 2004, donata dagli eredi. Il museo la presentò nella mostra «Terza dimensione. Scultori per Ca’ Pesaro» (5 giugno - 4 luglio 2004), dedicata alle opere donate dagli artisti o dai loro eredi, e poi in «Le forme del moderno». Secondo il catalogo del 2006, nella raccolta le opere di Romanelli sono sei.
 
 Il *Tondo* è stato esposto al Centro Culturale Candiani di Mestre nella mostra [Matisse e la luce del Mediterraneo](/mostre/) (28 settembre 2024 - 4 marzo 2025), costruita sulle collezioni di Ca’ Pesaro.
