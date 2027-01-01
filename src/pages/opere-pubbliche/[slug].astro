@@ -17,7 +17,7 @@ const mappa = `https://www.openstreetmap.org/search?query=${encodeURIComponent(`
 const jsonld = [
   briciole([['Giuseppe Romanelli', '/'], ['Opere pubbliche', '/opere-pubbliche/'], [d.title, path]]),
   { '@type': 'CreativeWork', name: d.title, url: `${SITE}${path}`, creator: autore, ...(d.anno ? { dateCreated: d.anno } : {}),
-    locationCreated: { '@type': 'Place', name: `${d.luogo}, ${d.citta}` } },
+    ...(d.mappa ? { locationCreated: { '@type': 'Place', name: `${d.luogo}, ${d.citta}` } } : {}) },
 ];
 ---
 <Base title={d.title} description={descrizione} jsonld={jsonld}>
@@ -26,7 +26,7 @@ const jsonld = [
     <p class="eyebrow">{ZONE[d.zona]}</p>
     <h1>{d.title}</h1>
     <dl class="scheda-luogo">
-      <dt>Luogo</dt>{' '}<dd>{d.luogo}, {d.citta} · <a href={mappa} rel="noopener">mappa</a></dd>
+      <dt>Luogo</dt>{' '}<dd>{d.luogo}, {d.citta}{d.mappa && <> · <a href={mappa} rel="noopener">mappa</a></>}</dd>
       {d.anno && <><dt>Anno</dt>{' '}<dd>{d.anno}</dd>{' '}</>}
       <dt>{d.opere.length > 1 ? 'Opere' : 'Opera'}</dt>{' '}
       <dd><ul>{d.opere.map((o) => <li>{o}</li>)}</ul></dd>{' '}

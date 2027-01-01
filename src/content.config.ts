@@ -93,6 +93,8 @@ const luoghi = defineCollection({
     zona: z.enum(['venezia', 'isole', 'terraferma', 'provincia', 'veneto', 'italia', 'musei']),
     luogo: z.string(),
     citta: z.string(),
+    // false se l'opera è in una collezione senza una sede nota: niente collegamento alla mappa
+    mappa: z.boolean().default(true),
     anno: z.string().optional(),
     opere: z.array(z.string()).min(1),
     fonti: z.array(z.object({ etichetta: z.string(), url: z.url().optional() })).min(1),
