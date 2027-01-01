@@ -63,6 +63,22 @@
   altri:
     - { etichetta: "scheda con data e misure, dalla mostra Le forme del moderno", url: "https://archivio-capesaro.visitmuve.it/it/mostre/archivio-mostre/le-forme-del-moderno-scultura-a-ca%E2%80%99-pesaro-da-medardo-rosso-a-viani-da-rodin-ad-arturo-martini/2011/07/1468/opere-esposte-2/" }
 
+- id: gallerie-d-italia-zodiaco
+  gruppo: opere
+  titolo: "Segni dello Zodiaco, sei pannelli"
+  fonte: "Gallerie d’Italia, collezioni corporate di Intesa Sanpaolo"
+  descrizione: "Pannelli in rame sbalzato e argentato, 1970 circa, dalla Cassa di Risparmio di Venezia. Ogni scheda ha la fotografia e le misure."
+  url: https://gallerieditalia.com/it/patrimonio-artistico/collezioni-corporate/opere/segni-dello-zodiaco-capricorno-e-acquario-giuseppe-romanelli/
+  sul_sito: { etichetta: Segni dello Zodiaco, url: /opere-pubbliche/gallerie-d-italia-zodiaco/ }
+
+- id: raam-ca-pesaro
+  gruppo: opere
+  titolo: "Donne sedute e Spazio limitato"
+  fonte: "Archivio RAAM, collezioni di Ca’ Pesaro"
+  descrizione: "Registra a Ca’ Pesaro due opere di Romanelli: Donne sedute, bronzo, 1964-1969 (inventario 2899), e Spazio limitato, 1975 (inventario 3311)."
+  url: https://archivioraam.org/museo/fondazione-musei-civici-di-venezia-ca-pesaro-galleria-internazionale-darte-moderna
+  sul_sito: { etichetta: Opere a Ca’ Pesaro, url: /opere-pubbliche/ca-pesaro/ }
+
 - id: iccd-via-crucis
   gruppo: opere
   titolo: Via Crucis, chiesa di San Giuseppe di Castello
@@ -180,6 +196,15 @@
   descrizione: "Sulla raccolta di Ca’ Pesaro: La bagnante di Romanelli fu donata dagli eredi ed entrò nel museo tra il 1999 e il 2004. L’artista è presente nella collezione con sei opere, schedate nel catalogo di Flavia Scotton del 2006 (nota 64)."
   url: https://unitesi.unive.it/retrieve/e49403e6-e619-4e2b-8c12-c5fa9ed4d2d2/846071-1186977.pdf
   sul_sito: { etichetta: Opere a Ca’ Pesaro, url: /opere-pubbliche/ca-pesaro/ }
+
+- id: creatini-2019
+  gruppo: studi
+  titolo: "Dalla laguna a Porto Marghera. Lungo le questioni del patriarcato di Angelo Giuseppe Roncalli"
+  fonte: "Federico Creatini, tesi di dottorato, Università degli Studi di Bergamo"
+  anno: "2019"
+  descrizione: "Pubblica una fotografia del 13 ottobre 1961 con la Madonna di Fatima di Marghera, attribuita a Romanelli dalla scritta sul retro (p. 248, fig. 13 e nota 57)."
+  url: https://aisberg.unibg.it/handle/10446/128730
+  sul_sito: { etichetta: Madonna di Fatima, url: /opere-pubbliche/marghera-madonna-di-fatima/ }
 
 # Cataloghi e pieghevoli in biblioteca
 - id: ia-biennale-1940
